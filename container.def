@@ -1,0 +1,37 @@
+Bootstrap: docker
+From: ubuntu:22.04
+%labels
+    Author juho.mikkonen@uef.fi
+    version v0.1
+
+%post 
+    export DEBIAN_FRONTEND=noninteractive
+    # Update system and install requirements
+    apt-get -qq update
+	
+    apt install build-essential zlib1g-dev libncurses5-dev libgdbm-dev libnss3-dev libssl-dev libreadline-dev libffi-dev libsqlite3-dev wget libbz2-dev -y
+    wget https://www.python.org/ftp/python/3.9.12/Python-3.9.12.tgz
+    tar -xvzf Python-3.9.12.tgz
+    cd Python-3.9.12
+    ./configure --enable-optimizations
+    make -j4
+    make install
+    ln -s /usr/local/bin/python3 /usr/local/bin/python
+
+    pip3 install --upgrade pip
+    pip3 install jupyter
+    python3 -m pip install --upgrade pandas
+    python3 -m pip install --upgrade numpy
+    python3 -m pip install --upgrade matplotlib
+    python3 -m pip install --upgrade seaborn
+    python3 -m pip install --upgrade scikit-learn
+    python3 -m pip install --upgrade https://github.com/juhmi/sklearn-hierarchical-classification/tarball/develop
+    python3 -m pip install --upgrade mlxtend
+	python3 -m pip install --upgrade combat
+	python3 -m pip install --upgrade plotly
+	python3 -m pip install --upgrade umap-learn
+	python3 -m pip install --upgrade scanpy
+	python3 -m pip install --upgrade applicability-domain
+	python3 -m pip install --upgrade mrmr_selection
+	python3 -m pip install --upgrade xgboost
+	python3 -m pip install --upgrade lightgbm
