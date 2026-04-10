@@ -1,5 +1,4 @@
-# REMAP-CL
-**R**e‑**E**valuation and **M**apping of **A**nnotated **P**henotypes in **C**ell **L**ines  
+# HiSACS - Hierarchical Supervised Alignment of Cancer cell lines to tumor Subtypes
 
 This repository contains the source code for processing TCGA, GETx, CCLE and GDSC data and building hierarchical models for predicting the tissue and subtype origins of cancer cell lines. 
 
