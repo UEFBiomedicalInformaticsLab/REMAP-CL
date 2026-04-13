@@ -1,6 +1,6 @@
 # HiSACS - Hierarchical Supervised Alignment of Cancer cell lines to tumor Subtypes
 
-This repository contains the source code for processing TCGA, GETx, CCLE and GDSC data and building hierarchical models for predicting the tissue and subtype origins of cancer cell lines. 
+This repository contains the source code for processing TCGA, GTEx, CCLE and GDSC data and building hierarchical models for predicting the tissue and subtype origins of cancer cell lines. 
 
 # Publications
 The following publications refer to this repository  
