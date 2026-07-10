@@ -30,6 +30,14 @@ Suggested order of executing scripts is:
   - Applicability_domain_analysis.ipynb
 - Visualizations
   - Data_visualization.ipynb
+- Ablation analysis
+  - Data preparation and visualization: Ablation_analysis.ipynb
+  - Ablation model training: select_features_classify_ablation.py
+- External dataset preprocessing, model training and performance analysis
+  - External_validation_OV.ipynb
+  - Training using: select_features_classify_external.py
+- Cell line prediction analysis
+  - CL_pred_analysis.ipynb
  
 Modify the paths as needed and follow other instructions contained in the notebooks.
 
