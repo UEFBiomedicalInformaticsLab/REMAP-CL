@@ -41,6 +41,9 @@ Suggested order of executing scripts is:
  
 Modify the paths as needed and follow other instructions contained in the notebooks.
 
+# Preprocessed data
+ The data collection and preprocessing may be skipped by downloading the processed data from Zenodo: https://doi.org/10.5281/zenodo.21531844
+
 # Contacts
 - Juho Mikkonen (juho.mikkonen@uef.fi)
 - Vittorio Fortino (vittorio.fortino@uef.fi)
