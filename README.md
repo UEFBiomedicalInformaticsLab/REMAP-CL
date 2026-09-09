@@ -1,10 +1,11 @@
 # HiSACS - Hierarchical Supervised Alignment of Cancer cell lines to tumor Subtypes
 
-This repository contains the source code for processing TCGA, GTEx, CCLE and GDSC data and building hierarchical models for predicting the tissue and subtype origins of cancer cell lines. 
+This repository contains the source code for processing TCGA, GTEx, CCLE and GDSC data, building hierarchical models for predicting the tissue and subtype origins of cancer cell lines and analyzing the predictions. 
 
 # Publications
 The following publications refer to this repository  
-1) 
+[1] Mikkonen J, Rintala TJ, Fortino V. Hierarchical modeling of tumor subtypes in cell lines using large-scale genomic datasets. iScience. 2026;29(9):117315. https://www.cell.com/action/showFullText?pii=S2589004226026933. doi:10.1016/j.isci.2026.117315
+  
 
 # Environment
 The file container.def contains an Apptainer Definition File file for building a container with the necessary Python environment for running the Python code. Instructions for building and using the container are found [here.](https://apptainer.org/docs/user/main/build_a_container.html#building-containers-from-apptainer-definition-files)
